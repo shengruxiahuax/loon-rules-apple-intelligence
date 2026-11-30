@@ -6,7 +6,7 @@ DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,youtubei.googleapis.com
 DOMAIN-SUFFIX,ggpht.com
 
-# X (Twitter) 固定干净节点防封号
+# X（含视频，走代理组省流量）
 DOMAIN-SUFFIX,x.com
 DOMAIN-SUFFIX,twitter.com
 DOMAIN-SUFFIX,twimg.com
