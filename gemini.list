@@ -1,21 +1,16 @@
-# Gemini & AI 专属规则
-DOMAIN-KEYWORD,gemini
-DOMAIN-KEYWORD,generativelanguage
-DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
-DOMAIN-SUFFIX,generativelanguage.googleapis.com
-DOMAIN-SUFFIX,googleapis.com
-DOMAIN-SUFFIX,gemini.google.com
-DOMAIN-SUFFIX,bard.google.com
-DOMAIN-SUFFIX,googlebard.com
+# Google + Gemini + Muse（绑单独策略/大妈）
+# —— Google 核心 ——
+DOMAIN-SUFFIX,google.com
+DOMAIN-SUFFIX,gmail.com
+DOMAIN-SUFFIX,gstatic.com
+# —— Gemini（gemini/aistudio/bard 的 google.com 子域名已被上面覆盖）——
 DOMAIN-SUFFIX,ai.google.dev
-DOMAIN-SUFFIX,aistudio.google.com
+DOMAIN-SUFFIX,googlebard.com
 DOMAIN-SUFFIX,deepmind.google
 DOMAIN-SUFFIX,deepmind.com
+DOMAIN-SUFFIX,generativelanguage.googleapis.com
+DOMAIN-SUFFIX,robinfrontend-pa.googleapis.com
 DOMAIN-SUFFIX,alkalimakersuite-pa.clients6.google.com
-
-# muse & AI 专属规则
+# —— Muse / Meta AI ——
 DOMAIN-SUFFIX,muse.ai
-DOMAIN-SUFFIX,meta.com
-DOMAIN-SUFFIX,fbcdn.net
-DOMAIN-SUFFIX,fbsbx.com
 DOMAIN-SUFFIX,metaaiusercontent.com
