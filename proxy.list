@@ -13,26 +13,6 @@ DOMAIN-SUFFIX,twimg.com
 DOMAIN-SUFFIX,t.co
 DOMAIN-SUFFIX,grok.com
 
-# Meta (Facebook, Instagram, WhatsApp)
-
-# WhatsApp
-DOMAIN-SUFFIX,whatsapp.com
-DOMAIN-SUFFIX,whatsapp.net
-
-# Instagram
-DOMAIN-SUFFIX,instagram.com
-DOMAIN-SUFFIX,cdninstagram.com
-DOMAIN-SUFFIX,instagr.am
-
-# Facebook
-DOMAIN-SUFFIX,facebook.com
-DOMAIN-SUFFIX,fb.com
-DOMAIN-SUFFIX,fb.me
-DOMAIN-SUFFIX,fbcdn.net
-
-# Meta
-DOMAIN-SUFFIX,meta.com
-
 # Telegram 核心域名与 MTProto 直连 IP
 
 DOMAIN-SUFFIX,t.me
