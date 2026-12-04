@@ -4,6 +4,15 @@ DOMAIN-SUFFIX,google.com
 DOMAIN-SUFFIX,gmail.com
 DOMAIN-SUFFIX,gstatic.com
 DOMAIN-SUFFIX,googleapis.com
+# —— GV / Drive / Maps 常用补充 ——
+
+DOMAIN-SUFFIX,googleusercontent.com
+
+DOMAIN-SUFFIX,telephony.goog
+
+DOMAIN-SUFFIX,goo.gl
+
+DOMAIN-SUFFIX,g.co
 # —— Gemini（gemini/aistudio/bard 的 google.com 子域名已被上面覆盖）——
 DOMAIN-SUFFIX,ai.google.dev
 DOMAIN-SUFFIX,googlebard.com
