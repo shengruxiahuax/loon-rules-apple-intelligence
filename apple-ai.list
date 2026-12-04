@@ -21,6 +21,7 @@ DOMAIN-SUFFIX,mask-api.fe.apple-dns.net
 DOMAIN-SUFFIX,mask-t.apple-dns.net
 DOMAIN-SUFFIX,apple-cloudkit.com
 DOMAIN-SUFFIX,gateway.icloud.com
+DOMAIN-SUFFIX,probe.icloud.com
 DOMAIN-SUFFIX,setup.icloud.com
 DOMAIN-SUFFIX,icloud-content.com
 DOMAIN-SUFFIX,aaplimg.com
