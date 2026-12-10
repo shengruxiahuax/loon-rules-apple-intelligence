@@ -1,10 +1,16 @@
 # YouTube
 DOMAIN-SUFFIX,youtube.com
 DOMAIN-SUFFIX,youtu.be
+DOMAIN-SUFFIX,yt.be
+DOMAIN-SUFFIX,youtube-nocookie.com
+DOMAIN-SUFFIX,youtubekids.com
+DOMAIN-SUFFIX,youtubeeducation.com
 DOMAIN-SUFFIX,ytimg.com
 DOMAIN-SUFFIX,googlevideo.com
 DOMAIN-SUFFIX,youtubei.googleapis.com
-DOMAIN-SUFFIX,ggpht.com
+DOMAIN-SUFFIX,youtube.googleapis.com
+DOMAIN-SUFFIX,yt3.ggpht.com
+DOMAIN-SUFFIX,yt3.googleusercontent.com
 
 # X（含视频，走代理组省流量）
 DOMAIN-SUFFIX,x.com
@@ -14,8 +20,8 @@ DOMAIN-SUFFIX,t.co
 DOMAIN-SUFFIX,grok.com
 
 # Telegram 核心域名与 MTProto 直连 IP
-
 DOMAIN-SUFFIX,t.me
+DOMAIN-SUFFIX,telegram.me
 DOMAIN-SUFFIX,telegra.ph
 DOMAIN-SUFFIX,telegram.org
 
