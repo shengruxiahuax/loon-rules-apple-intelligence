@@ -42,3 +42,10 @@ DOMAIN-SUFFIX,threads.com
 DOMAIN-SUFFIX,whatsapp.com
 DOMAIN-SUFFIX,whatsapp.net
 DOMAIN-SUFFIX,wa.me
+# Pickle
+DOMAIN-SUFFIX,pickle.com
+DOMAIN-SUFFIX,picklemem.com
+DOMAIN-SUFFIX,stytch.com
+DOMAIN-SUFFIX,livekit.app
+DOMAIN-SUFFIX,soniox.com
+IP-CIDR,161.115.160.0/19,no-resolve
